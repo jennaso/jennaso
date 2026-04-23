@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-브라우저에서 `http://localhost:5173` 을 열면 됩니다.
+브라우저에서 `http://localhost:8080` 을 열면 됩니다.
 
 ## 조작
 
