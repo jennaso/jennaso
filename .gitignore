@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+*.local
+
+.vite
+.cache
+*.tsbuildinfo
+
+.DS_Store
+*.log
+npm-debug.log*
+
+.env
+.env.local
+.env.*.local
